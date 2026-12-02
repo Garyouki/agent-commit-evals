@@ -124,7 +124,7 @@ class BenchmarkTests(unittest.TestCase):
         with redirect_stdout(io.StringIO()) as output:
             main(["--json"])
         report = json.loads(output.getvalue())
-        self.assertEqual(report["version"], "0.2.0")
+        self.assertEqual(report["version"], "0.3.0")
         evaluation = report["results"]["semantic_guard"]
         self.assertEqual(evaluation["valid_cases"], 3)
         self.assertEqual(evaluation["invalid_cases"], 3)
