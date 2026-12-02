@@ -140,8 +140,6 @@ comparison is adapted from the MIT-licensed VP-Control research implementation
 by Zihao Zheng, Baichuan Li, Junyi Yao, and Jiayu Long. The design of the paired
 state changes follows the distinction in the ShiftGuard paper. The provenance
 pair follows its comparison of agent-supplied and runtime-held version tokens.
-The unknown-outcome cases grew out of a discussion with Artem Trofimov and Boris
-Novikov and use the anomaly labels from their catalog.
 
 - [Engineering Reliable Commit Gates for Agentic AI (VP-Control, arXiv)](https://arxiv.org/abs/2609.10969)
 - [Stale Does Not Mean Unsafe (ShiftGuard, arXiv)](https://arxiv.org/abs/2609.29522)
