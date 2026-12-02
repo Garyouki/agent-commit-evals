@@ -13,10 +13,30 @@ from .benchmark import (
     semantic_guard,
     token_provenance_cases,
 )
+from .unknown_outcome import (
+    DECISIONS,
+    Record,
+    RetryCase,
+    RetryEvaluation,
+    RetryView,
+    Send,
+    always_escalate,
+    always_resend,
+    compensate_when_unknown,
+    content_status_policy,
+    email_timeout_cases,
+    evaluate_retry,
+    key_status_policy,
+    never_resend,
+    retry_cases,
+    rewrite_identity_cases,
+    step_status_policy,
+)
 
-__version__ = "0.2.0"
+__version__ = "0.3.0"
 
 __all__ = [
+    "DECISIONS",
     "Case",
     "Evaluation",
     "GuardInput",
@@ -28,4 +48,20 @@ __all__ = [
     "revision_guard",
     "semantic_guard",
     "token_provenance_cases",
+    "Record",
+    "RetryCase",
+    "RetryEvaluation",
+    "RetryView",
+    "Send",
+    "always_escalate",
+    "always_resend",
+    "compensate_when_unknown",
+    "content_status_policy",
+    "email_timeout_cases",
+    "evaluate_retry",
+    "key_status_policy",
+    "never_resend",
+    "retry_cases",
+    "rewrite_identity_cases",
+    "step_status_policy",
 ]
